@@ -2,32 +2,32 @@
 
 This is a database for [AdVent](https://github.com/denis-stepanov/advent), the TV ads arrestor. For a description of how AdVent works, refer to its repository. This repository contains a database of TV jingle hashes. These are used by AdVent in order to decide when the ads sound has to be cut.
 
-## Database v20261122
+## Database v20261210
 
 ```
 (advent-pyenv) $ db-djv-pg dbinfo
 Dejavu database info:
-  Fingerprinted / total tracks = 494 / 494
-  Peak groups                  = 158675 (avg. ~= 321 per track)
-  Fingerprints                 = 4310382 (avg. ~= 8725 per track)
-  Total fingerprinted time    ~= 2381 s (avg. ~= 4.8 s per track)
-  Database size               ~= 586 MB (avg. ~= 1.19 MB per track)
-  Fingerprinting frequency    ~= 1810 Hz (~= 4.11% of sampling frequency 44100 Hz)
+  Fingerprinted / total tracks = 495 / 495
+  Peak groups                  = 159013 (avg. ~= 321 per track)
+  Fingerprints                 = 4317366 (avg. ~= 8722 per track)
+  Total fingerprinted time    ~= 2385 s (avg. ~= 4.8 s per track)
+  Database size               ~= 586 MB (avg. ~= 1.18 MB per track)
+  Fingerprinting frequency    ~= 1810 Hz (~= 4.10% of sampling frequency 44100 Hz)
   Hash size                    = 10 B
-  Hash collisions             ~= 47.09%
+  Hash collisions             ~= 47.12%
   First update                ~= 2026-05-10 16:14:34
-  Last update                 ~= 2026-11-22 22:05:56
-  Last vacuum                 ~= 2026-11-22 21:39:07
+  Last update                 ~= 2026-12-10 22:42:33
+  Last vacuum                 ~= 2026-12-10 22:50:45
 
 AdVent database info:
   Countries                    = 1
   TV channels                  = 14 (avg. ~= 14 per country)
-  Jingles                      = 494 (avg. ~= 35 per TV channel)
-  Pure entry / entry jingles   = 94 / 380
-  Pure exit / exit jingles     = 114 / 400
+  Jingles                      = 495 (avg. ~= 35 per TV channel)
+  Pure entry / entry jingles   = 92 / 381
+  Pure exit / exit jingles     = 114 / 403
   No action jingles            = 0
   Time coverage from           = 2022-02-05
-  Time coverage till           = 2026-11-21
+  Time coverage till           = 2026-12-01
 (advent-pyenv) $
 ```
 
